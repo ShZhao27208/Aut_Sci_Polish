@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "shuozhao",
+  "description": "Aut_Sci_Polish — Academic paper polishing and AI-trace reduction",
+  "owner": {
+    "name": "Shuo Zhao",
+    "email": "2720828562@qq.com"
+  },
+  "plugins": [
+    {
+      "name": "sci-polish",
+      "version": "1.0.0",
+      "description": "Two-stage academic paper polishing: de-AI editing + 8-dimension quality improvement",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/sci-polish"]
+    }
+  ]
+}
